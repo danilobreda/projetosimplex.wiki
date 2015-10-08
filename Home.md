@@ -8,4 +8,4 @@ George Bernard Dantzig foi um matemático americano que em 1975 desenvolveu a te
 * Jorge
 * Anderson
 
-## DEMO: [projetosimplex.esy.es](projetosimplex.esy.es)
+## DEMO: [projetosimplex.esy.es](http://projetosimplex.esy.es)
